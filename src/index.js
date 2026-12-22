@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import dotenv from 'dotenv';
 import { postStories } from './discord.js';
+import { writeReports } from './report.js';
 import { fetchAll } from './sources.js';
 import { addSeen, filterNew, loadSeen, saveSeen } from './state.js';
 import { pickHeadlines, summarise } from './summarizer.js';
@@ -13,7 +14,8 @@ async function saveLatest(stories) {
   const date = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kuala_Lumpur' });
   const items = stories.map((s, i) => ({
     number: i + 1, title: s.title, source: s.source, url: s.url,
-    summary: s.summary ?? '', category: s.category ?? '', date,
+    summary: s.report?.points.join(' ') ?? s.summary ?? '',
+    importance: s.report?.importance ?? '', impact: s.report?.impact ?? '', category: s.category ?? '', date,
   }));
   await mkdir(dataDir, { recursive: true });
   await writeFile(new URL('latest.json', dataDir), `${JSON.stringify(items, null, 2)}\n`);
@@ -43,9 +45,13 @@ try {
     }
   }
   console.log(`Selected: ${picked.length}`);
+  picked = await writeReports(picked, {
+    apiKey: process.env.GROQ_API_KEY,
+    model: process.env.GROQ_MODEL || undefined,
+  }, log);
 
   if (process.argv.includes('--dry-run')) {
-    picked.forEach((s, i) => console.log(`${i + 1}. [${s.source}] ${s.title}\n   ${s.summary ?? '(no summary)'}\n   ${s.url}`));
+    picked.forEach((s, i) => console.log(`${i + 1}. [${s.source}] ${s.title}\n   ${s.report ? `${s.report.importance}: ${s.report.points.join(' ')}\n   Impact: ${s.report.impact}` : '(no report)'}\n   ${s.url}`));
     console.log('Dry run: nothing posted or written.');
   } else if (picked.length) {
     const sent = [];

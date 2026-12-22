@@ -8,14 +8,21 @@ export function toEmbed(story, now = new Date()) {
   const when = now.toLocaleString('en-GB', {
     timeZone: 'Asia/Kuala_Lumpur', dateStyle: 'medium', timeStyle: 'short',
   });
+  const r = story.report;
   const lines = [`**${[story.category, story.source].filter(Boolean).join(' · ')}**`];
-  if (story.summary) {
-    const points = story.summary.split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/);
-    lines.push(...points.map((p) => `• ${p}`));
+  const n = story.number ?? 1;
+  if (r) {
+    lines.push(`**Importance: ${r.importance}**`, '', '**Key points**');
+    lines.push(...r.points.map((p) => `• ${p} [${n}]`));
+    lines.push('', `**Industry impact (AI assessment): ${r.sectors.join(', ') || 'no clear effect'}**`);
+    if (r.impact) lines.push(r.impact);
+    lines.push('', `[${n}] [${story.source}](${story.url}) · based on ${r.basis}`);
+  } else {
+    if (story.summary) lines.push(story.summary);
+    if (story.whyItMatters) lines.push(`*Why it matters:* ${story.whyItMatters}`);
   }
-  if (story.whyItMatters) lines.push(`• *Why it matters:* ${story.whyItMatters}`);
   return {
-    title: cut(story.title, 256),
+    title: cut(story.number ? `${story.number}. ${story.title}` : story.title, 256),
     url: story.url,
     description: cut(lines.join('\n'), 4096),
     footer: { text: `${when} MYT` },
@@ -57,9 +64,19 @@ async function send(webhookUrl, embeds) {
 }
 
 // Calls onSent after each confirmed message, so a later failure loses nothing.
+export function overview(stories) {
+  const date = new Date().toLocaleDateString('en-GB', { timeZone: 'Asia/Kuala_Lumpur', dateStyle: 'long' });
+  const rows = stories.map((s) => `[${s.number}] ${s.report?.importance ?? 'Not rated'} · ${cut(s.title, 120)}`);
+  return {
+    title: `Daily tech report · ${date}`,
+    description: cut(`Here are today's ${stories.length} items. Details and sources follow.\n\n${rows.join('\n')}`, 4096),
+  };
+}
+
 export async function postStories(webhookUrl, stories, onSent) {
   if (!WEBHOOK.test(webhookUrl ?? '')) throw new Error('DISCORD_WEBHOOK_URL is missing or invalid');
   let done = 0;
+  await send(webhookUrl, [overview(stories)]);
   for (const embeds of splitEmbeds(stories.map((s) => toEmbed(s)))) {
     await send(webhookUrl, embeds);
     await onSent(stories.slice(done, done + embeds.length));
