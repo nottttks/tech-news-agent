@@ -8,9 +8,12 @@ export function toEmbed(story, now = new Date()) {
   const when = now.toLocaleString('en-GB', {
     timeZone: 'Asia/Kuala_Lumpur', dateStyle: 'medium', timeStyle: 'short',
   });
-  const lines = [`**${[story.source, story.category].filter(Boolean).join(' · ')}**`];
-  if (story.summary) lines.push(story.summary);
-  if (story.whyItMatters) lines.push(`*Why it matters:* ${story.whyItMatters}`);
+  const lines = [`**${[story.category, story.source].filter(Boolean).join(' · ')}**`];
+  if (story.summary) {
+    const points = story.summary.split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/);
+    lines.push(...points.map((p) => `• ${p}`));
+  }
+  if (story.whyItMatters) lines.push(`• *Why it matters:* ${story.whyItMatters}`);
   return {
     title: cut(story.title, 256),
     url: story.url,

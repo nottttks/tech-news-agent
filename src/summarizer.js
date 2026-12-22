@@ -34,7 +34,8 @@ export function validate(reply, candidates) {
     });
   }
   if (reply.stories.length && !picked.length) throw new Error('no valid stories in reply');
-  return picked.slice(0, 8);
+  // Keep stories on the same topic together.
+  return picked.slice(0, 8).sort((a, b) => a.category.localeCompare(b.category));
 }
 
 export async function summarise(stories, { apiKey, model = 'openai/gpt-oss-120b' }) {
