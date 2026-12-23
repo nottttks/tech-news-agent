@@ -2,7 +2,7 @@ name: Daily digest
 
 on:
   schedule:
-    - cron: "17 1 * * *" # 9:17 AM Malaysia time
+    - cron: "17 23 * * *" # 8:00 AM Malaysia time
   workflow_dispatch:
 
 permissions:
