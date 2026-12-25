@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "title": "papercut ng mf servers targeted in ai assisted zero day attacks",
+    "seenAt": "2026-12-25T03:18:32.066Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "title": "mongodb warns of critical flaw enabling admin password resets",
+    "seenAt": "2026-12-25T03:18:32.066Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "title": "microsoft shares mitigations for unpatched windows smb flaw",
+    "seenAt": "2026-12-25T03:18:32.066Z"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "title": "rabbit r1 gets a rebirth with os3 software overhaul",
+    "seenAt": "2026-12-25T03:18:32.066Z"
+  },
+  {
+    "url": "https://github.com/openai/codex/issues/70477",
+    "title": "openai codex now refuses to compose original music via midi notation and code",
+    "seenAt": "2026-12-25T03:18:31.839Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "title": "popular to do app things now works with chatgpt and claude",
+    "seenAt": "2026-12-25T03:18:31.839Z"
+  },
+  {
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "title": "rust 1 101",
+    "seenAt": "2026-12-25T03:18:31.839Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "title": "singapore healthcare data breach impacts 1 1 million people",
+    "seenAt": "2026-12-25T03:18:31.839Z"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
     "title": "cloudflare reports 3 000 jump in cyberattack response calls in december as ai hacking takes off",
     "seenAt": "2026-12-24T03:32:25.579Z"
