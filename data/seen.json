@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://eprint.iacr.org/2026/3595",
+    "title": "new collision attacks on sha 512",
+    "seenAt": "2026-12-28T03:00:55.423Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "title": "vodafone data breach exposes banking details of some uk customers",
+    "seenAt": "2026-12-28T03:00:55.423Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "title": "rogers warns of data breach impacting internet and tv customers",
+    "seenAt": "2026-12-28T03:00:55.423Z"
+  },
+  {
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "title": "windows 3 1 source code leaked",
+    "seenAt": "2026-12-28T03:00:55.423Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "title": "google says it s adding guardrails to prevent gemini from weakening cryptography",
+    "seenAt": "2026-12-28T03:00:55.273Z"
+  },
+  {
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "title": "json huang an algorithm for parsing json on gpus",
+    "seenAt": "2026-12-28T03:00:55.273Z"
+  },
+  {
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "title": "nvidia s ai chips use 6 9 of world euv capacity up from 1 in 2023",
+    "seenAt": "2026-12-28T03:00:55.273Z"
+  },
+  {
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "title": "dav1d 1 6 0 concorde",
+    "seenAt": "2026-12-28T03:00:55.273Z"
+  },
+  {
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "title": "north korean crypto hacks are reportedly powered by ai and social engineering",
     "seenAt": "2026-12-27T02:46:11.344Z"
