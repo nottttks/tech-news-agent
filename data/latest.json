@@ -1,90 +1,90 @@
 [
   {
     "number": 1,
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "summary": "Google announced new guardrails for its Gemini AI models (Carbon and Neon) to prevent use in breaking widely used cryptographic schemes The update follows discussions with U.S. defenders and government after NSA and other agencies warned of evolving cryptographic threats Google revised its generative AI policy to explicitly prohibit using its models to weaken cryptography, while aiming to limit impact on legitimate defensive and research use The move follows a joint industry statement (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle) to accelerate transition to post‑quantum cryptography Google said the safeguards will affect only a limited set of specific requests and will be refined to reduce false positives",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "summary": "U.S. tech employers announced 178,450 job cuts through November 2026, a 16% increase year‑over‑year Research from MIT and Microsoft found AI tools led tech firms to hire far fewer junior programmers, while senior hiring remained stable National Vulnerability Database recorded over 107,000 software flaws from Jan‑Nov 2026, more than double the total for all of 2025 Epoch AI reported nearly 19,000 security flaws identified in December 2026 alone, up from about 5,400 a year earlier The BLS projects a 21% growth in information security analyst employment over the next decade, far outpacing the 3% overall job growth rate",
     "importance": "High",
-    "impact": "The restrictions may modestly limit certain cryptographic research or tooling that relies on Gemini, but are unlikely to disrupt broader AI or tech operations. They reflect growing industry‑government coordination on post‑quantum security, which could accelerate adoption of new cryptographic standards.",
+    "impact": "The surge in software vulnerabilities is likely to increase demand for cybersecurity talent and drive higher security spending across tech firms. Companies will need to accelerate patch management and invest in AI‑enhanced security tools to keep pace with faster‑moving threats.",
     "category": "AI",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "number": 2,
-    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "source": "Hacker News",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "summary": "A Rust library called pleasant enables parsing JSON entirely on GPUs using parallel primitives. The algorithm transforms JSON byte streams into token tapes in six parallel steps, leveraging SIMD-like GPU execution (SIMT) and monoid-based prefix scans. The approach aims to outperform CPU-based parsers such as simdjson in throughput and energy efficiency. The author plans a series of posts detailing each stage, optimizations, and benchmark results against simdjson. The method handles complex JSON features (escaped quotes, backslashes) by representing per-byte state transitions as composable functions. No immediate action required from users; the work is exploratory and not yet a released product.",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "summary": "Anthropic disabled a device-fingerprinting module called Umber Finch in Claude Desktop for Windows and macOS after it was discovered by researcher Wild Variable The module, present in version 20.3155.1, collected up to 136 data fields including machine identifiers, security software, and activity counters, and sent an encrypted 8,291‑byte report with 20 fields Anthropic said the scanner was enabled only for some accounts as a test to detect resellers and did not record keystrokes or chats The module was removed in version 20.3155.2 for Windows and macOS; the Linux version never contained it Anthropic has not disclosed how many accounts were affected and has not responded to media inquiries The issue was publicly reported on December 25, 2023",
     "importance": "High",
-    "impact": "The technique could significantly accelerate JSON-heavy workloads (e.g., logging, API gateways) by offloading parsing to GPUs, potentially lowering CPU load and energy use. Adoption is likely once the library matures, though practical impact remains uncertain until benchmarks are published.",
-    "category": "Dev tools",
-    "date": "2026-12-28"
+    "impact": "The discovery raises privacy and trust concerns for AI desktop applications, likely prompting tighter scrutiny and possibly tighter compliance measures for similar products. While the immediate risk is limited to the few accounts used in the test, the incident could affect user adoption and regulatory attention on data‑collection practices.",
+    "category": "AI",
+    "date": "2026-12-29"
   },
   {
     "number": 3,
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "source": "Hacker News",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "summary": "Nvidia's AI chips used an estimated 6‑9% of global EUV lithography capacity in 2026, up from about 1% in 2023 Total EUV exposures for Nvidia chips grew from ~0.73 million in 2023 to ~12.6 million in 2026, driven largely by high‑bandwidth memory (HBM) demand World EUV capacity only grew ~24‑25% in the same period, so Nvidia's share is rising faster than overall capacity expansion",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "source": "GitHub Blog",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "summary": "GitHub replaced its fragmented internal DNS stack (Unbound, NSD, PowerDNS, Route 53/NS1) with a unified PowerDNS‑based architecture called Excelsior. The new design consolidates recursive, authoritative and traffic‑management functions into PowerDNS, reducing the deployment to a single machine per site and eliminating zone‑transfer dependencies. State replication is handled by PowerDNS Lightning Stream using Azure Blob Storage, with an added Azure backend contributed to the open‑source project. A shadow‑query system (dnstap) was used to mirror live traffic to the new stack for validation before cut‑over, ensuring no service disruption. A Zone Updater service synchronises recursor configuration with the locally replicated authoritative zones, completing the automated sync loop.",
     "importance": "High",
-    "impact": "The increasing reliance on EUV for Nvidia's AI chips could strain the limited EUV scanner supply, potentially affecting chip production schedules for Nvidia and its foundry partners (TSMC, SK hynix, Samsung). This may lead to higher manufacturing costs and longer lead times for advanced AI hardware.",
-    "category": "Release",
-    "date": "2026-12-28"
+    "impact": "The consolidation simplifies GitHub's DNS operations, improves observability and resilience, and provides a reusable Azure‑native replication model for other organisations. This likely strengthens overall infrastructure reliability but the direct business impact is limited to internal services.",
+    "category": "Dev tools",
+    "date": "2026-12-29"
   },
   {
     "number": 4,
-    "title": "Dav1d 1.6.0 Concorde",
-    "source": "Hacker News",
-    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-    "summary": "Dav1d 1.6.0 released, introducing a mostly lock‑free scheduler and threading improvements The new scheduler reduces context switches by 20× on 64 threads, yielding ~12% faster decoding at 32 threads and ~40% at 64 threads Peak memory usage drops 6%‑17% for 1080p decoding due to tighter block storage Platform‑specific optimizations: AVX2 film‑grain gains 2‑3× speed on x86, ARM64 film‑grain and motion‑compensation speedups for cheap phone CPUs Main contributors: Henrik Gramner (major changes), plus Andreas Pastor, Ronald Bultje, Victorien Le Couviour‑Tuffet, Arpad Panyik, Timothy Herchen, Martin Storsjö",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "summary": "Japan's Digital Agency reported unauthorized external access to the My Number Portal, exposing personal data of about 300,000 people, including national ID numbers for roughly 9,000 individuals The breach was discovered on Dec 19 after system errors and led to suspension of multiple online government services such as passport, pension, driver’s license, corporate registration and tax applications Exposed information includes names, addresses, email and phone numbers, and for a subset, bank account numbers and ID numbers; the agency warned of potential phishing and impersonation attacks The Digital Agency is investigating, will notify affected individuals, and aims to restore the suspended services by next month, though no specific date was given",
     "importance": "High",
-    "impact": "The faster, more efficient decoder is likely to improve performance of browsers, VLC, FFmpeg and mobile devices that use AV1, especially on multi‑core CPUs. Reduced memory footprint may lower power consumption on phones and TVs, benefiting both software vendors and hardware manufacturers.",
-    "category": "Release",
-    "date": "2026-12-28"
+    "impact": "The breach impacts the tech sector by highlighting vulnerabilities in large-scale government digital platforms and may prompt stricter security reviews for similar services. It is likely to increase regulatory scrutiny and drive investment in cybersecurity for public-sector IT systems.",
+    "category": "Security",
+    "date": "2026-12-29"
   },
   {
     "number": 5,
-    "title": "New Collision Attacks on SHA-512",
-    "source": "Hacker News",
-    "url": "https://eprint.iacr.org/2026/3595",
-    "summary": "Researchers presented the first practical collision attacks on 37-step and 38-step reduced SHA-512, achieving collisions with complexities of 2^52.39 and 2^53.58 compressions respectively They introduced new message-difference structures, SAT‑based characteristic search, and specialized message‑modification and table‑matching algorithms to reduce search complexity An improved theoretical attack on 39-step SHA-512 was also demonstrated, lowering the complexity to 2^93.01 compressions and producing a concrete semi‑free‑start collision",
+    "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "summary": "Rocket Software's Rocket Terminal Emulator Web Edition (RTE Web) has a missing authentication flaw for a critical function. The vulnerability enables an unauthenticated remote attacker to use the application as a proxy via WebSocket to open TCP connections to any address the server can reach. This could expose internal networks and hosts that are otherwise unreachable from the internet.",
     "importance": "High",
-    "impact": "These findings reduce the perceived security margin of SHA-512 variants, suggesting that cryptographic protocols relying on full‑strength SHA-512 may need to reassess their collision resistance assumptions. The impact on the broader tech industry is likely moderate, prompting increased scrutiny of hash‑function usage in security-sensitive applications.",
+    "impact": "The flaw could allow attackers to bypass network segmentation and access internal services, increasing the risk of data leakage or lateral movement. Impact is likely significant for organizations that deploy RTE Web in sensitive environments.",
     "category": "Security",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "number": 6,
-    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "title": "Blackboard confirms security breach behind global LMS outage",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers Unauthorized access was discovered on December 22, 2026 and the affected systems were taken offline Exposed data may include personal information, bank account details and partial payment card information, but not PINs, online banking logins or passwords Vodafone notified affected customers, UK authorities and the Information Commissioner's Office, and advised customers on fraud prevention The breach did not impact Vodafone's communication services",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "summary": "Blackboard took its LMS service offline on Dec 26 at 2:30 AM EST due to a security breach tied to a single sign‑on (SSO) configuration issue The breach accessed a limited number of customer environments in over 70 countries; compromised credentials were rotated and affected institutions were notified Service restoration began Dec 27 at 6:30 PM ET with full availability expected within 24‑36 hours; some customers must adjust authentication settings Blackboard enhanced sign‑in security, monitoring, and access controls and recommends MFA and signed SAML assertions",
     "importance": "High",
-    "impact": "The telecom sector faces reputational damage and likely increased regulatory scrutiny, though service continuity remains unaffected.",
+    "impact": "The incident highlights vulnerabilities in SSO implementations for cloud‑based education platforms, prompting institutions to review authentication configurations. Likely short‑term disruption for affected schools, but broader sector impact is limited to organizations using similar LMS services.",
     "category": "Security",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "number": 7,
-    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-    "summary": "Rogers Communications discovered a data breach on Dec 20 2023 affecting an internal system used for residential and business internet and TV customers in Ontario, New Brunswick, and Newfoundland Exposed data includes names, addresses, email addresses, phone numbers and Rogers account numbers; financial info, credit card numbers, dates of birth and passwords were not exposed Rogers secured the platform, notified law enforcement and is investigating; customers are warned of phishing attempts and advised to use strong passwords The number of affected customers was not disclosed",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "summary": "Mistral AI reported unauthorized access to a limited number of Vibe sandbox environments created on 3‑4 November 2026 The breach was detected and contained within hours; compromised sandboxes were decommissioned and stolen credentials revoked Affected customers were notified on 24 December 2026 and advised to rotate any secrets or credentials stored in the compromised sandboxes Mistral did not disclose the number of impacted customers and cannot confirm exactly what data was exfiltrated, but possible exposure includes source code, uploaded files, and session history This is Mistral AI's second disclosed breach of 2026, the first being a supply‑chain compromise of its SDK packages in May",
     "importance": "High",
-    "impact": "The breach may affect Rogers' telecom services and customer trust, likely prompting increased security measures and potential regulatory scrutiny in the tech sector.",
+    "impact": "The breach exposed potentially sensitive code and data in AI development sandboxes, likely prompting customers to audit and rotate credentials, which could temporarily disrupt AI workflows. While containment was rapid, the incident underscores security risks for AI platform providers and may affect trust in similar services.",
     "category": "Security",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "number": 8,
-    "title": "Windows 3.1 source code leaked",
-    "source": "Hacker News",
-    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-    "summary": "Windows 3.1 source code was leaked",
-    "importance": "Low",
-    "impact": "The leak concerns an outdated operating system with minimal usage today, so the impact on current technology products and security is likely negligible.",
-    "category": "Software",
-    "date": "2026-12-28"
+    "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "summary": "CVE-2026-152654 affects SonicWall SMA1000 appliances Authentication bypass exists in the management console REST API Unauthenticated remote attacker can read configuration and change security settings If SSH is reachable, attacker may gain full OS control",
+    "importance": "High",
+    "impact": "The vulnerability exposes SonicWall network appliances to remote takeover, potentially compromising enterprise network security. This is likely to drive urgent patches and heightened scrutiny of similar networking products.",
+    "category": "Security",
+    "date": "2026-12-29"
   }
 ]

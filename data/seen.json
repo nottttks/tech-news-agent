@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+    "title": "cve 2026 155261 rocket software rocket terminal emulator missing authentication for critical function vulnerability",
+    "seenAt": "2026-12-29T04:47:32.511Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "title": "blackboard confirms security breach behind global lms outage",
+    "seenAt": "2026-12-29T04:47:32.511Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "title": "mistral ai discloses breach asks users to rotate credentials",
+    "seenAt": "2026-12-29T04:47:32.511Z"
+  },
+  {
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+    "title": "cve 2026 152654 sonicwall sma1000 appliances authentication bypass using an alternate path or channel vulnerability",
+    "seenAt": "2026-12-29T04:47:32.511Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "title": "ai s gift to workers in 2027 could be more security holes to patch",
+    "seenAt": "2026-12-29T04:47:32.339Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "title": "anthropic removes claude app system scanner after privacy backlash",
+    "seenAt": "2026-12-29T04:47:32.339Z"
+  },
+  {
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "title": "re architecting github s dns building a simpler more resilient stack",
+    "seenAt": "2026-12-29T04:47:32.339Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "title": "japan suspends some online services after my number portal breach",
+    "seenAt": "2026-12-29T04:47:32.339Z"
+  },
+  {
     "url": "https://eprint.iacr.org/2026/3595",
     "title": "new collision attacks on sha 512",
     "seenAt": "2026-12-28T03:00:55.423Z"
