@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "title": "nvidia s biggest startup bets since 2023 from ai labs to robots",
+    "seenAt": "2026-12-30T03:39:56.661Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "title": "papercut patches seven flaws exploited in zero day attacks",
+    "seenAt": "2026-12-30T03:39:56.661Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "title": "hackers exploit critical rce flaw in bytedance ai agent",
+    "seenAt": "2026-12-30T03:39:56.661Z"
+  },
+  {
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+    "title": "cve 2026 149358 carel boss supervisors use of weak credentials vulnerability",
+    "seenAt": "2026-12-30T03:39:56.661Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "title": "google confirms hackers stole gemini 4 ai model code in breach",
+    "seenAt": "2026-12-30T03:39:56.475Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "title": "hidden claude code data collector used on less than 10 of users",
+    "seenAt": "2026-12-30T03:39:56.475Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "title": "xpeng ceo says humanoid robots could become more profitable than its cars",
+    "seenAt": "2026-12-30T03:39:56.475Z"
+  },
+  {
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "title": "niels provos on bcrypt honeypots ai agents and imagining how things go wrong",
+    "seenAt": "2026-12-30T03:39:56.475Z"
+  },
+  {
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
     "title": "cve 2026 155261 rocket software rocket terminal emulator missing authentication for critical function vulnerability",
     "seenAt": "2026-12-29T04:47:32.511Z"

@@ -1,90 +1,90 @@
 [
   {
     "number": 1,
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "summary": "U.S. tech employers announced 178,450 job cuts through November 2026, a 16% increase year‑over‑year Research from MIT and Microsoft found AI tools led tech firms to hire far fewer junior programmers, while senior hiring remained stable National Vulnerability Database recorded over 107,000 software flaws from Jan‑Nov 2026, more than double the total for all of 2025 Epoch AI reported nearly 19,000 security flaws identified in December 2026 alone, up from about 5,400 a year earlier The BLS projects a 21% growth in information security analyst employment over the next decade, far outpacing the 3% overall job growth rate",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "summary": "Google disclosed a cyberattack on its cloud testing environment on Dec. 24-25 2026 where attackers stole code from Gemini 4 Hydrogen and Gemini 4 Carbon models The breach exploited a vulnerability tied to an employee credential but did not affect customer data, training data, or other Google models Google blocked the attacker, says operations continue normally and is working with law enforcement Google is enhancing defenses with automated detection, anti‑distillation sampling, rapid account enforcement, and its Secure AI Framework (SAIF)",
     "importance": "High",
-    "impact": "The surge in software vulnerabilities is likely to increase demand for cybersecurity talent and drive higher security spending across tech firms. Companies will need to accelerate patch management and invest in AI‑enhanced security tools to keep pace with faster‑moving threats.",
+    "impact": "The theft of Gemini model code highlights growing risks to AI intellectual property, likely prompting tighter security and industry collaboration. While Google’s services remain unaffected, the incident may increase scrutiny on AI model protection across the sector.",
     "category": "AI",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "number": 2,
-    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-    "summary": "Anthropic disabled a device-fingerprinting module called Umber Finch in Claude Desktop for Windows and macOS after it was discovered by researcher Wild Variable The module, present in version 20.3155.1, collected up to 136 data fields including machine identifiers, security software, and activity counters, and sent an encrypted 8,291‑byte report with 20 fields Anthropic said the scanner was enabled only for some accounts as a test to detect resellers and did not record keystrokes or chats The module was removed in version 20.3155.2 for Windows and macOS; the Linux version never contained it Anthropic has not disclosed how many accounts were affected and has not responded to media inquiries The issue was publicly reported on December 25, 2023",
-    "importance": "High",
-    "impact": "The discovery raises privacy and trust concerns for AI desktop applications, likely prompting tighter scrutiny and possibly tighter compliance measures for similar products. While the immediate risk is limited to the few accounts used in the test, the incident could affect user adoption and regulatory attention on data‑collection practices.",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "summary": "Anthropic removed a device‑fingerprinting module (named Umber Finch) from Claude Desktop and is deleting data collected during a test that ran Dec 15‑27 The test affected <10% of users on Free, Pro, Max, and Ultra plans; enterprise, API, government, and third‑party installs were excluded Older versions still contain inactive code; users should update to Claude Code version 20.3155.2 (or run apt upgrade on Linux) to remove it Anthropic says the module did not read conversations or control devices but could have accessed broader data The scanner was also present, now disabled, in iOS and Android apps and will be removed in upcoming mobile updates",
+    "importance": "Medium",
+    "impact": "The incident highlights privacy and trust concerns for AI product users and may prompt stricter oversight of data‑collection features; updates are required for desktop users, while broader industry impact is likely limited but could influence future AI app security practices.",
     "category": "AI",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "number": 3,
-    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-    "source": "GitHub Blog",
-    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-    "summary": "GitHub replaced its fragmented internal DNS stack (Unbound, NSD, PowerDNS, Route 53/NS1) with a unified PowerDNS‑based architecture called Excelsior. The new design consolidates recursive, authoritative and traffic‑management functions into PowerDNS, reducing the deployment to a single machine per site and eliminating zone‑transfer dependencies. State replication is handled by PowerDNS Lightning Stream using Azure Blob Storage, with an added Azure backend contributed to the open‑source project. A shadow‑query system (dnstap) was used to mirror live traffic to the new stack for validation before cut‑over, ensuring no service disruption. A Zone Updater service synchronises recursor configuration with the locally replicated authoritative zones, completing the automated sync loop.",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "summary": "XPeng plans to begin mass production of its IRON humanoid robot in January 2027 and aims for it to become more profitable than its car business within 3-4 years. The company expects 75% of its automotive technologies, including vision-language-action systems and in‑house AI chips, to be reusable in the robots. XPeng is targeting business customers first, with talks for deployments in retail, pharmacies and museums, and is seeking overseas distributors and multilingual support (30‑40 languages).",
     "importance": "High",
-    "impact": "The consolidation simplifies GitHub's DNS operations, improves observability and resilience, and provides a reusable Azure‑native replication model for other organisations. This likely strengthens overall infrastructure reliability but the direct business impact is limited to internal services.",
-    "category": "Dev tools",
-    "date": "2026-12-29"
+    "impact": "The move could broaden XPeng's revenue base and accelerate convergence of automotive AI and robotics, likely spurring competition in the humanoid robot market. Success would increase demand for custom AI chips and related semiconductor supply, though commercial viability remains uncertain.",
+    "category": "AI",
+    "date": "2026-12-30"
   },
   {
     "number": 4,
-    "title": "Japan suspends some online services after My Number Portal breach",
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-    "summary": "Japan's Digital Agency reported unauthorized external access to the My Number Portal, exposing personal data of about 300,000 people, including national ID numbers for roughly 9,000 individuals The breach was discovered on Dec 19 after system errors and led to suspension of multiple online government services such as passport, pension, driver’s license, corporate registration and tax applications Exposed information includes names, addresses, email and phone numbers, and for a subset, bank account numbers and ID numbers; the agency warned of potential phishing and impersonation attacks The Digital Agency is investigating, will notify affected individuals, and aims to restore the suspended services by next month, though no specific date was given",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "source": "GitHub Blog",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "summary": "Anthropic's Mythos model uncovered a long‑standing vulnerability in OpenBSD that dates back to a 1998 commit by Niels Provos, exposing a bug that could bring down machines with a single packet; The bug remained undiscovered for 27 years, highlighting risks of legacy code and prompting concerns about AI‑driven vulnerability discovery; Provos co‑created the bcrypt password‑hashing algorithm, contributed to Google Safe Browsing, led security at Stripe, and is now developing AI‑focused honeypots and the \"Iron Curtain\" framework to enforce deterministic policies for AI agents; Provos demonstrated that AI models can rediscover old vulnerabilities (e.g., a 16‑year‑old FFmpeg bug) and even find new zero‑day issues, but the flood of low‑quality AI‑generated security reports burdens open‑source maintainers; He advocates building invariants into systems to prevent whole classes of attacks rather than relying solely on detection.",
     "importance": "High",
-    "impact": "The breach impacts the tech sector by highlighting vulnerabilities in large-scale government digital platforms and may prompt stricter security reviews for similar services. It is likely to increase regulatory scrutiny and drive investment in cybersecurity for public-sector IT systems.",
-    "category": "Security",
-    "date": "2026-12-29"
+    "impact": "AI‑driven vulnerability scanning could accelerate discovery of critical bugs but also overwhelm maintainers with false reports, likely prompting tighter integration of AI tools with verification processes. Legacy code risks remain high, urging the tech industry to prioritize secure design and AI safety frameworks.",
+    "category": "Dev tools",
+    "date": "2026-12-30"
   },
   {
     "number": 5,
-    "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-    "summary": "Rocket Software's Rocket Terminal Emulator Web Edition (RTE Web) has a missing authentication flaw for a critical function. The vulnerability enables an unauthenticated remote attacker to use the application as a proxy via WebSocket to open TCP connections to any address the server can reach. This could expose internal networks and hosts that are otherwise unreachable from the internet.",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "summary": "Nvidia's stock fell about 40% from its October 2026 peak amid a scandal involving CEO Jensen Huang and a suspected Chinese spy, but the company still holds roughly a $3.4 trillion market cap In 2026 Nvidia participated in 139 AI‑related investment deals, with its corporate VC NVentures adding 30 deals in 2025 compared to just one in 2022 Nvidia invested heavily in major AI startups, including up to $30 billion in OpenAI's $122 billion round (Mar 2026), up to $10 billion in Anthropic (Nov 2025), $12.93 billion acquisition of Hugging Face (Sep 2026), and large stakes in companies such as Groq, Cursor, xAI, Mistral AI, and many others The company announced a strategic partnership to invest up to $100 billion in OpenAI over time, and numerous other multi‑billion‑dollar rounds across more than 30 AI startups from 2023‑2026 Analysts expect Nvidia may scale back its investment pace in 2027 due to the ongoing controversy and corporate turbulence Several portfolio companies faced operational setbacks (e.g., Nscale’s 8‑GW data‑center pause, Inflection’s founder departure) highlighting risk exposure",
     "importance": "High",
-    "impact": "The flaw could allow attackers to bypass network segmentation and access internal services, increasing the risk of data leakage or lateral movement. Impact is likely significant for organizations that deploy RTE Web in sensitive environments.",
-    "category": "Security",
-    "date": "2026-12-29"
+    "impact": "The scandal and stock decline could lead Nvidia to reduce its aggressive AI startup funding, potentially slowing growth in the broader AI ecosystem. However, its existing large‑scale commitments and partnerships mean the impact on AI development is likely moderate and uncertain in the short term.",
+    "category": "Release",
+    "date": "2026-12-30"
   },
   {
     "number": 6,
-    "title": "Blackboard confirms security breach behind global LMS outage",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-    "summary": "Blackboard took its LMS service offline on Dec 26 at 2:30 AM EST due to a security breach tied to a single sign‑on (SSO) configuration issue The breach accessed a limited number of customer environments in over 70 countries; compromised credentials were rotated and affected institutions were notified Service restoration began Dec 27 at 6:30 PM ET with full availability expected within 24‑36 hours; some customers must adjust authentication settings Blackboard enhanced sign‑in security, monitoring, and access controls and recommends MFA and signed SAML assertions",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "summary": "PaperCut released emergency security updates (versions 26.0.8 and 25.0.15) for its NG and MF print‑management software addressing seven flaws, some used in zero‑day AI‑assisted attacks All previously released Windows, Linux and macOS versions of PaperCut NG and MF are affected; customers on 24.x or earlier must upgrade to supported 25.x or 26.x releases The vendor advises administrators to block inbound internet access to servers, prioritize patching internet‑facing installations, and verify for compromise using provided IoCs",
     "importance": "High",
-    "impact": "The incident highlights vulnerabilities in SSO implementations for cloud‑based education platforms, prompting institutions to review authentication configurations. Likely short‑term disruption for affected schools, but broader sector impact is limited to organizations using similar LMS services.",
+    "impact": "Print‑management products are at risk of remote code execution, prompting urgent patching across enterprise IT environments. The AI‑assisted exploitation suggests a broader trend of automated attack tooling, likely influencing security priorities in the tech sector.",
     "category": "Security",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "number": 7,
-    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "summary": "Mistral AI reported unauthorized access to a limited number of Vibe sandbox environments created on 3‑4 November 2026 The breach was detected and contained within hours; compromised sandboxes were decommissioned and stolen credentials revoked Affected customers were notified on 24 December 2026 and advised to rotate any secrets or credentials stored in the compromised sandboxes Mistral did not disclose the number of impacted customers and cannot confirm exactly what data was exfiltrated, but possible exposure includes source code, uploaded files, and session history This is Mistral AI's second disclosed breach of 2026, the first being a supply‑chain compromise of its SDK packages in May",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "summary": "Critical RCE vulnerability CVE-2026-81735 in ByteDance's open-source AI agent UI‑TARS allows command execution without authentication Fix was committed on GitHub on July 1 but not released to the npm package; npm version 1.2.4 remains vulnerable as of Dec 28 2026 The flaw affects MCP servers that listen on all network interfaces in HTTP mode, enabling arbitrary shell commands and unauthorized file access A second DNS‑rebinding issue (GHSA‑h392‑jwjc‑v348) was also reported and remains unpatched Researchers advise switching affected MCP servers to stdio mode or removing/isolating them and investigating for unauthorized activity",
     "importance": "High",
-    "impact": "The breach exposed potentially sensitive code and data in AI development sandboxes, likely prompting customers to audit and rotate credentials, which could temporarily disrupt AI workflows. While containment was rapid, the incident underscores security risks for AI platform providers and may affect trust in similar services.",
+    "impact": "The vulnerabilities expose AI‑agent deployments and related server infrastructure to active exploitation, likely forcing developers to revert to older versions or re‑architect deployments, which could delay projects and increase security workload. Impact on broader tech supply chains is likely limited to organizations using UI‑TARS, but the incident highlights supply‑chain risks for open‑source AI tools.",
     "category": "Security",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "number": 8,
-    "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
     "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
-    "summary": "CVE-2026-152654 affects SonicWall SMA1000 appliances Authentication bypass exists in the management console REST API Unauthenticated remote attacker can read configuration and change security settings If SSH is reachable, attacker may gain full OS control",
-    "importance": "High",
-    "impact": "The vulnerability exposes SonicWall network appliances to remote takeover, potentially compromising enterprise network security. This is likely to drive urgent patches and heightened scrutiny of similar networking products.",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+    "summary": "A vulnerability (CVE-2026-149358) was identified in CAREL boss supervisory controllers. The flaw allows remote attackers with web interface access to use predictable credentials for a built-in privileged account. Exploitation can grant administrative rights, expose supervision data, and modify settings such as set points, schedules, and alarms. Affected devices control refrigeration and HVAC supervision, potentially leading to operational disruption.",
+    "importance": "Medium",
+    "impact": "The flaw could affect manufacturers and operators of HVAC and refrigeration systems by allowing unauthorized changes to critical control parameters. Impact on the broader tech industry is likely limited to vendors and users of CAREL products, while the risk to operational continuity in affected facilities is moderate.",
     "category": "Security",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   }
 ]
