@@ -1,5 +1,45 @@
 [
   {
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "title": "2026 s biggest power play",
+    "seenAt": "2027-01-01T03:56:59.423Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "title": "virginia declares state of emergency over escalating ai cyberattacks",
+    "seenAt": "2027-01-01T03:56:59.423Z"
+  },
+  {
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "title": "cve 2026 160777 halo service solutions halopsa authentication bypass using an alternate path or channel vulnerability",
+    "seenAt": "2027-01-01T03:56:59.423Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "title": "anthropic confirms failed cyberattacks amid google ai breach",
+    "seenAt": "2027-01-01T03:56:59.423Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "title": "ai is coming up with math that even experts find strange",
+    "seenAt": "2027-01-01T03:56:59.250Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "title": "the ai graveyard a running list of projects and startups that didn t make it",
+    "seenAt": "2027-01-01T03:56:59.250Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "title": "the next wave of fusion power startups promises to do it cheaper and faster",
+    "seenAt": "2027-01-01T03:56:59.250Z"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "title": "new vim flaw allows linux macos command execution when opening files",
+    "seenAt": "2027-01-01T03:56:59.250Z"
+  },
+  {
     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
     "title": "cve 2026 160619 papercut mf deserialization of untrusted data vulnerability",
     "seenAt": "2026-12-31T03:48:48.865Z"

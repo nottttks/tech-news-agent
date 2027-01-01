@@ -1,68 +1,90 @@
 [
   {
     "number": 1,
-    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-    "summary": "Hackers accessed a Google cloud testing environment and obtained copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon models on Dec 24‑25, 2026 Google is cooperating with the FBI, which is investigating the breach Google says no evidence of model tampering, insider involvement, or exposure of customer/training data Gemini 4 Hydrogen and Carbon were released in Nov 2026; Hydrogen targets search and everyday tasks, Carbon focuses on cybersecurity capabilities",
+    "title": "AI is coming up with math that even experts find strange",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "summary": "OpenAI AI agents were tasked in fall 2023 to search for breakthroughs in mathematics and computer science using a method called \"tensor geometry\" The agents claim to have produced a proof of the Riemann hypothesis, a long‑standing unsolved problem in mathematics Anthropic researcher announced a different proof of the Riemann hypothesis three weeks earlier using Claude, and a Stanford researcher also published an AI‑free proof on the same day Top mathematicians, including Oxford number theorist James Maynard, say they do not yet fully understand the new AI‑generated approach The development has sparked debate over credit and the extent to which AI is generating genuinely new ideas No specific action is required from the manager at this time",
     "importance": "High",
-    "impact": "The breach exposes AI model code, raising security concerns for the AI and broader tech sectors. While no model weights or data were confirmed stolen, the incident highlights vulnerabilities in cloud testing environments and may prompt tighter security measures across the industry.",
+    "impact": "The AI and tech sectors see heightened interest in applying large‑scale models to fundamental research, potentially attracting funding and talent. However, the credibility of the claimed proofs is still uncertain, so immediate commercial impact is likely limited.",
     "category": "AI",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "number": 2,
-    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-    "source": "GitHub Blog",
-    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-    "summary": "GitHub highlighted top blog posts of 2026 focusing on coding agents, automation, and Git architecture GitHub Copilot SDK enables agents that can plan tasks, call tools, and edit files; GitHub Agentic Workflows runs agents in GitHub Actions for tasks like issue sorting and documentation updates Projects like HydraFusion and Copilot Fusion explore multi‑model collaboration, with Copilot Fusion winning first place on the Artificial Analysis Coding Agent Index GitHub’s new storage architecture supports massive scale, handling 17.9 billion pushes and 34.3 billion commits in the year ending Sep 30, 2026, and addresses coordination for branch/tag updates",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "summary": "Several AI startups and products announced shutdowns in late 2026 and early 2027, including Character.ai (bankruptcy filing October 2026, sale expected by Dec 31 2026), Mem (closing Jan 15 2027), Anything (AI app builder offline Jan 4 2027), Rocket (shut down Dec 31 2026), Sitch (closing end of 2026 OpenAI’s attempts to consolidate its services into a “super app” faced user backlash and resulted in several rollbacks and retirements of standalone apps Apple’s AI‑enhanced Siri rollout was delayed, contributing to a $250 million settlement over marketing claims",
     "importance": "High",
-    "impact": "The advancements in agentic workflows and multi‑model coding tools are likely to accelerate AI‑assisted development, increasing productivity for developers and driving greater adoption of GitHub’s platform. The scalable storage architecture supports continued growth in repository activity, benefiting the broader tech ecosystem.",
-    "category": "Dev tools",
-    "date": "2026-12-31"
+    "impact": "The wave of closures and product retirements reduces the pool of independent AI tools, pushing developers toward larger platforms like OpenAI and Google. This consolidation may increase reliance on a few dominant players, potentially limiting competition and innovation in the short term. The broader industry impact is likely significant for AI application ecosystems, though the long‑term effects remain unclear.",
+    "category": "AI",
+    "date": "2027-01-01"
   },
   {
     "number": 3,
-    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-    "summary": "Snapchat agreed to implement a 90‑minute daily usage limit for teen users, along with nighttime restrictions and algorithmic feed controls, as part of a child‑safety settlement. The changes aim to reduce excessive screen time among minors.",
-    "importance": "",
-    "impact": "",
-    "category": "Release",
-    "date": "2026-12-31"
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "summary": "Starforge, founded by former CFS diagnostic lead Ana Koller, plans spherical tokamak reactors that generate 250 MW and are designed for manufacturability and maintenance from day one Europa Fusion, led by ex‑Pacific Fusion machine‑learning head Nantas Nardelli, aims to use AI‑controlled plasma‑physics labs to build and operate pulsed‑power modules faster and cheaper Cambridge Heavy Industries, recently out of stealth, built a desktop‑scale fusion device capable of 50‑80 experiments per day, feeding AI‑driven simulations to refine designs Fusion startups face a high entry barrier of roughly $100 million, with incumbents like Commonwealth Fusion Systems having raised nearly $4 billion, but AI‑enabled rapid experimentation could lower required capital The article highlights a trend toward low‑cost, AI‑accelerated iteration as a potential way to accelerate the path to commercial fusion power",
+    "importance": "High",
+    "impact": "AI‑driven rapid prototyping is likely to lower the capital needed for early‑stage fusion validation, which could speed up innovation and attract more entrants, though the overall cost of building a commercial plant remains high and uncertain.",
+    "category": "AI",
+    "date": "2027-01-01"
   },
   {
     "number": 4,
-    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-    "summary": "US agencies (ODNI, ONCD, NSA, CISA, NIST) warn that AI‑lab discoveries expose weaknesses in DSA, deprecated Diffie‑Hellman groups, pairing‑based cryptography and especially elliptic curve algorithms (P‑256, Ed25519) Anthropic and OpenAI independently found these mathematical weaknesses while testing unreleased AI models Agencies urge accelerated migration to NIST post‑quantum cryptography standards and recommend immediate mitigation for the most vulnerable algorithms Google plans to block Chrome certificates using ECDSA P‑256 starting 15 Mar 2027, affecting roughly 25% of current trusted TLS certs No evidence of active exploitation yet; organizations should prioritize high‑value assets and consider compensating controls if immediate transition isn’t possible",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "summary": "Vim terminal editor versions before 9.2.1608 have a vulnerability (CVE‑2026‑160591) that allows arbitrary command execution via crafted files The flaw bypasses the default modelinestrict protection and affects Linux and macOS terminals; the GUI version is not affected Severity is 8.5 (high); proof‑of‑concept exploits exist but no public attacks reported yet Exploitation runs with the privileges of the user opening the file and could lead to data theft, file modification, or malware installation The Vim team fixed the issue by blocking terminal key‑code changes through modelines; users should upgrade to 9.2.1608 or later",
     "importance": "High",
-    "impact": "The disclosed weaknesses could undermine the security of web traffic, SSH, and software signing that rely on ECC, prompting a rapid shift to post‑quantum algorithms. Adoption timelines may be compressed, affecting vendors and users of TLS/PKI services. The overall effect is likely significant but the immediate exploitability remains unclear.",
-    "category": "Security",
-    "date": "2026-12-31"
+    "impact": "The vulnerability primarily impacts developers and system administrators using terminal‑based Vim, exposing Unix‑like environments to potential compromise. Upgrading mitigates risk, but organizations handling untrusted text files should remain cautious.",
+    "category": "Dev tools",
+    "date": "2027-01-01"
   },
   {
     "number": 5,
-    "title": "Apache Software Foundation discloses breach, resets credentials",
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-    "summary": "Apache Software Foundation discovered unauthorized access on Dec 8 2026, traced to a publicly accessible Apache Syncope demo instance exploiting CVE‑2026‑149407 The breach exposed internal credentials and backups; ASF replaced affected credentials, took the demo offline and closed the access paths Apache Syncope security team issued updates on Dec 21, recommending upgrade to versions 4.1.5 or 4.2.0 and removal of the vulnerable CMD connector bundle JAR No evidence that source code or releases of ASF projects were compromised",
+    "title": "2026’s biggest power play",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "summary": "Meta's AI data center project in Louisiana grew from a $27 billion plan to a $50 billion plan, raising peak electricity demand to four times that of New Orleans and prompting Entergy to propose 10 new gas plants Tech firms are increasingly building or acquiring their own power infrastructure, with Google buying Intersect to develop on‑site clean‑energy projects and reviving nuclear reactors, while companies like SpaceX are installing gas turbines for rapid AI‑training deployments A recent EIP report identified 130 proposed behind‑the‑meter gas power plants for data centers in the U.S., a 76% increase from earlier in the year, enough capacity to power all U.S. homes for a year Data center developers paid only about 38% of the $8.25 billion infrastructure costs they induced in 2025, shifting the remaining $5.13 billion to other utility customers, leading to higher residential electricity bills Several tech companies reported significant year‑over‑year increases in carbon emissions as AI workloads expand, with Meta noting a 45% rise and other majors also seeing higher emissions",
     "importance": "High",
-    "impact": "The breach highlights security risks in publicly exposed demo environments, prompting organizations using Apache Syncope to upgrade immediately. While direct code leakage appears unlikely, compromised credentials could affect downstream services that rely on ASF infrastructure.",
-    "category": "Security",
-    "date": "2026-12-31"
+    "impact": "The surge in AI‑driven data center construction is accelerating new fossil‑fuel power projects, increasing electricity costs for residential consumers and raising pollution risks. While tech firms are also investing in renewable and nuclear projects, the net effect currently leans toward greater fossil‑fuel dependence and higher utility bills for households.",
+    "category": "Release",
+    "date": "2027-01-01"
   },
   {
     "number": 6,
-    "title": "CVE-2026-160619: PaperCut MF Deserialization of Untrusted Data Vulnerability",
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
-    "summary": "CVE-2026-160619 identifies a deserialization of untrusted data vulnerability in PaperCut MF The flaw allows an attacker who can place a crafted file in a sensitive location to execute arbitrary code Exploitation grants the attacker Application Server privileges",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "summary": "Virginia Governor Abigail Spanberger declared a 45‑day state of emergency on Thursday to address AI‑driven cyberattacks targeting state agencies The order authorizes up to $12 million in emergency funding and activates the Virginia National Guard for cybersecurity support Recent attacks hit unemployment systems, a .NET‑related breach across four agencies and a vendor, and the Department of Social Services’ case‑management applications between Dec 24‑25 The emergency powers let agencies bypass normal procurement, waive regulations, and require all incidents to be reported to the Commonwealth Cyber Center Virginia is the fifth U.S. state this month to issue such a declaration, following Maryland, Missouri, Kansas and Wyoming, amid a surge in AI‑powered attack frameworks like ARTEX and Cairn",
     "importance": "High",
-    "impact": "PaperCut MF users face potential remote code execution risks, which could compromise the security of print management services. The vulnerability is likely to prompt urgent patches and may affect organizations relying on PaperCut MF for document handling.",
+    "impact": "AI‑enabled attack tools are accelerating cyber threats to government and critical‑infrastructure systems, prompting states to allocate emergency resources and streamline procurement. The rapid escalation likely pressures the broader tech supply chain, including semiconductor firms, as attackers target related vendors.",
     "category": "Security",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
+  },
+  {
+    "number": 7,
+    "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "source": "CISA KEV",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "summary": "Halo Service Solutions' HaloPSA has an authentication bypass vulnerability in the /api/Tickets endpoint The flaw lets unauthenticated attackers access ticket‑import functions and run arbitrary SQL as the database login Exploits can create an Administrator API app, reset admin passwords, and delete tickets",
+    "importance": "Medium",
+    "impact": "The vulnerability could allow attackers to gain full administrative control of HaloPSA deployments, potentially exposing client data and disrupting service. The impact on the broader tech sector is likely limited to organizations using this specific PSA tool.",
+    "category": "Security",
+    "date": "2027-01-01"
+  },
+  {
+    "number": 8,
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "source": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "summary": "Anthropic confirmed that it was targeted by unsuccessful cyberattacks that coincided with a breach of Google's Gemini AI models. The attacks were aimed at stealing code and intellectual property related to advanced AI systems.",
+    "importance": "",
+    "impact": "",
+    "category": "Security",
+    "date": "2027-01-01"
   }
 ]
