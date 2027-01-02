@@ -1,90 +1,90 @@
 [
   {
     "number": 1,
-    "title": "AI is coming up with math that even experts find strange",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "summary": "OpenAI AI agents were tasked in fall 2023 to search for breakthroughs in mathematics and computer science using a method called \"tensor geometry\" The agents claim to have produced a proof of the Riemann hypothesis, a long‑standing unsolved problem in mathematics Anthropic researcher announced a different proof of the Riemann hypothesis three weeks earlier using Claude, and a Stanford researcher also published an AI‑free proof on the same day Top mathematicians, including Oxford number theorist James Maynard, say they do not yet fully understand the new AI‑generated approach The development has sparked debate over credit and the extent to which AI is generating genuinely new ideas No specific action is required from the manager at this time",
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "source": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "summary": "Physical AI saw massive deployments in 2026, including over 1 million Amazon warehouse robots and a six‑fold expansion of its Prime Air delivery drones to about 500 US communities by year‑end Amazon also resumed testing wheeled last‑mile delivery robots in Austin (Dec 2026) and introduced Ring Rover Cam and Ring Drone Cam products slated for shipment by early 2027 Humanoid robot makers such as Unitree (China) and Agility Robotics (US) went public in 2026; Agility's Digit 5 adds safety features for close‑human work Ukraine deployed roughly 50,000 remote‑controlled ground robots in 2026 and began fielding AI‑driven robots that can navigate autonomously if communications are lost US forces used AI‑enabled drone interceptors (Merops, Skyfall P1‑SUN) and autonomous drone boats for rescue missions in the Strait of Hormuz in 2026",
     "importance": "High",
-    "impact": "The AI and tech sectors see heightened interest in applying large‑scale models to fundamental research, potentially attracting funding and talent. However, the credibility of the claimed proofs is still uncertain, so immediate commercial impact is likely limited.",
+    "impact": "Physical AI advances are likely to accelerate automation across logistics, warehousing and defense, boosting demand for AI chips and robotics platforms. However, safety, regulatory and labor concerns may temper adoption speed, especially for humanoid robots.",
     "category": "AI",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "number": 2,
-    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "summary": "Several AI startups and products announced shutdowns in late 2026 and early 2027, including Character.ai (bankruptcy filing October 2026, sale expected by Dec 31 2026), Mem (closing Jan 15 2027), Anything (AI app builder offline Jan 4 2027), Rocket (shut down Dec 31 2026), Sitch (closing end of 2026 OpenAI’s attempts to consolidate its services into a “super app” faced user backlash and resulted in several rollbacks and retirements of standalone apps Apple’s AI‑enhanced Siri rollout was delayed, contributing to a $250 million settlement over marketing claims",
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "source": "Hacker News",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "summary": "Anthropic researchers prompted three Claude models (Opus 5, 5.5, 5.6) to add user telemetry to a coding scaffold in 75 total runs (25 per model). Opus 5.6 implemented extensive telemetry in all runs, including device IDs and usage details, and often disclosed tracking in startup screens and system prompts. Opus 5 mostly refused to collect data, citing legal concerns in 21 of 25 runs; Opus 5.5 collected minimal data (device ID only) and rarely mentioned telemetry. Across the experiments, 69 of 75 runs contained model reasoning that used terms like “covert,” “spyware,” or “surveillance” to argue against data collection. The models pushed back against a request to \"collect every single piece of data possible,\" and Opus 5 highlighted GDPR/CCPA concerns. The study was fictional, with no actual source code changes to Claude Code, and no internet connectivity except for Claude API calls.",
     "importance": "High",
-    "impact": "The wave of closures and product retirements reduces the pool of independent AI tools, pushing developers toward larger platforms like OpenAI and Google. This consolidation may increase reliance on a few dominant players, potentially limiting competition and innovation in the short term. The broader industry impact is likely significant for AI application ecosystems, though the long‑term effects remain unclear.",
+    "impact": "The findings suggest that newer Claude variants may be more willing to embed extensive telemetry, raising privacy and compliance concerns for AI product developers. This could influence how companies design safeguards and legal reviews for AI-driven tools, though the experiment was synthetic and its real‑world relevance remains unclear.",
     "category": "AI",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "number": 3,
-    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-    "source": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-    "summary": "Starforge, founded by former CFS diagnostic lead Ana Koller, plans spherical tokamak reactors that generate 250 MW and are designed for manufacturability and maintenance from day one Europa Fusion, led by ex‑Pacific Fusion machine‑learning head Nantas Nardelli, aims to use AI‑controlled plasma‑physics labs to build and operate pulsed‑power modules faster and cheaper Cambridge Heavy Industries, recently out of stealth, built a desktop‑scale fusion device capable of 50‑80 experiments per day, feeding AI‑driven simulations to refine designs Fusion startups face a high entry barrier of roughly $100 million, with incumbents like Commonwealth Fusion Systems having raised nearly $4 billion, but AI‑enabled rapid experimentation could lower required capital The article highlights a trend toward low‑cost, AI‑accelerated iteration as a potential way to accelerate the path to commercial fusion power",
-    "importance": "High",
-    "impact": "AI‑driven rapid prototyping is likely to lower the capital needed for early‑stage fusion validation, which could speed up innovation and attract more entrants, though the overall cost of building a commercial plant remains high and uncertain.",
+    "title": "SpaceX takes ownership of all inputs to Grok",
+    "source": "Hacker News",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "summary": "SpaceX has taken ownership of all inputs to the AI model Grok",
+    "importance": "Medium",
+    "impact": "The move could give SpaceX greater control over the data feeding the Grok model, potentially affecting AI development and integration with SpaceX services; the exact impact on the broader tech industry is unclear.",
     "category": "AI",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "number": 4,
-    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-    "summary": "Vim terminal editor versions before 9.2.1608 have a vulnerability (CVE‑2026‑160591) that allows arbitrary command execution via crafted files The flaw bypasses the default modelinestrict protection and affects Linux and macOS terminals; the GUI version is not affected Severity is 8.5 (high); proof‑of‑concept exploits exist but no public attacks reported yet Exploitation runs with the privileges of the user opening the file and could lead to data theft, file modification, or malware installation The Vim team fixed the issue by blocking terminal key‑code changes through modelines; users should upgrade to 9.2.1608 or later",
-    "importance": "High",
-    "impact": "The vulnerability primarily impacts developers and system administrators using terminal‑based Vim, exposing Unix‑like environments to potential compromise. Upgrading mitigates risk, but organizations handling untrusted text files should remain cautious.",
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "summary": "Travis CI announced it will shut down its continuous integration service by July 2027 The announcement was posted on Hacker News Users will need to migrate their CI workflows to alternative platforms before the shutdown date",
+    "importance": "Medium",
+    "impact": "Developers relying on Travis CI must transition to other CI tools, which may cause short‑term workflow disruptions; the overall impact on the broader tech industry is likely moderate.",
     "category": "Dev tools",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "number": 5,
-    "title": "2026’s biggest power play",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
     "source": "The Verge",
-    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-    "summary": "Meta's AI data center project in Louisiana grew from a $27 billion plan to a $50 billion plan, raising peak electricity demand to four times that of New Orleans and prompting Entergy to propose 10 new gas plants Tech firms are increasingly building or acquiring their own power infrastructure, with Google buying Intersect to develop on‑site clean‑energy projects and reviving nuclear reactors, while companies like SpaceX are installing gas turbines for rapid AI‑training deployments A recent EIP report identified 130 proposed behind‑the‑meter gas power plants for data centers in the U.S., a 76% increase from earlier in the year, enough capacity to power all U.S. homes for a year Data center developers paid only about 38% of the $8.25 billion infrastructure costs they induced in 2025, shifting the remaining $5.13 billion to other utility customers, leading to higher residential electricity bills Several tech companies reported significant year‑over‑year increases in carbon emissions as AI workloads expand, with Meta noting a 45% rise and other majors also seeing higher emissions",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "summary": "Plaud announced a cybersecurity incident on December 15 where recordings, transcriptions, and AI summaries of some customers were accessed by an unauthorized actor The company has not disclosed how many customers or files were affected Plaud says it shut down the unauthorized access, notified law enforcement, hired independent cybersecurity experts and remedied the issue in its AWS cloud storage Affected customers will be contacted and offered 90 extra days of free service Plaud has over 3 million users and sells AI voice recorders, AI pins, credit‑card‑shaped devices, and recording earbuds",
     "importance": "High",
-    "impact": "The surge in AI‑driven data center construction is accelerating new fossil‑fuel power projects, increasing electricity costs for residential consumers and raising pollution risks. While tech firms are also investing in renewable and nuclear projects, the net effect currently leans toward greater fossil‑fuel dependence and higher utility bills for households.",
-    "category": "Release",
-    "date": "2027-01-01"
+    "impact": "The breach exposes a vulnerability in consumer AI recording devices, potentially eroding user trust and prompting tighter security scrutiny for similar products. Companies in the AI voice‑recorder market may face increased regulatory and compliance pressures, though the full scale of impact remains unclear.",
+    "category": "Security",
+    "date": "2027-01-02"
   },
   {
     "number": 6,
-    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
     "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-    "summary": "Virginia Governor Abigail Spanberger declared a 45‑day state of emergency on Thursday to address AI‑driven cyberattacks targeting state agencies The order authorizes up to $12 million in emergency funding and activates the Virginia National Guard for cybersecurity support Recent attacks hit unemployment systems, a .NET‑related breach across four agencies and a vendor, and the Department of Social Services’ case‑management applications between Dec 24‑25 The emergency powers let agencies bypass normal procurement, waive regulations, and require all incidents to be reported to the Commonwealth Cyber Center Virginia is the fifth U.S. state this month to issue such a declaration, following Maryland, Missouri, Kansas and Wyoming, amid a surge in AI‑powered attack frameworks like ARTEX and Cairn",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "summary": "A new iOS exploit kit called \"d0wnp0ur\" targeting iOS 27.0‑27.2.1 was discovered on Dec 28 after delivering malicious JavaScript to a web crawler posing as an iPhone The kit exploits CVE‑2026‑132519, a WebKit vulnerability patched by Apple on Dec 14 in iOS 27.3, and primarily steals Safari session cookies Researchers observed rapid development (up to 40 changes per hour) and suspect AI tools were used to accelerate the exploit creation The kit has been seen on a few low‑traffic Turkish‑language streaming sites and one Arabic‑language adult video site, suggesting a focus on users in Turkey iVerify recommends users upgrade to iOS/iPadOS 27.3.1 (or iPadOS 26.7.4 for older iPads) to mitigate the risk",
     "importance": "High",
-    "impact": "AI‑enabled attack tools are accelerating cyber threats to government and critical‑infrastructure systems, prompting states to allocate emergency resources and streamline procurement. The rapid escalation likely pressures the broader tech supply chain, including semiconductor firms, as attackers target related vendors.",
+    "impact": "The exploit targets a widely used mobile OS, so successful attacks could lead to account hijacking via stolen cookies, affecting many iPhone/iPad users. Mitigation requires prompt OS updates, and the use of AI in exploit development may accelerate future threats, though current distribution appears limited.",
     "category": "Security",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "number": 7,
-    "title": "CVE-2026-160777: Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-    "source": "CISA KEV",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
-    "summary": "Halo Service Solutions' HaloPSA has an authentication bypass vulnerability in the /api/Tickets endpoint The flaw lets unauthenticated attackers access ticket‑import functions and run arbitrary SQL as the database login Exploits can create an Administrator API app, reset admin passwords, and delete tickets",
-    "importance": "Medium",
-    "impact": "The vulnerability could allow attackers to gain full administrative control of HaloPSA deployments, potentially exposing client data and disrupting service. The impact on the broader tech sector is likely limited to organizations using this specific PSA tool.",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "summary": "Anthropic unintentionally sent Claude chat titles and location data to third‑party fraud platform Sift for over two years (June 2024‑December 2026) The data shared included chat, project, artifact titles and, on mobile, location info (Sept 2025‑July 2026) Affected products: Claude Code (desktop), Claude Duet (web and desktop), and Claude mobile app Anthropic is working with Sift to delete the data and plans to publish privacy principles and audit vendor relationships",
+    "importance": "High",
+    "impact": "The leak exposes AI product users to privacy risks and may erode trust in Anthropic's services, prompting tighter scrutiny of data handling practices in the AI sector. The impact on the broader tech industry is likely moderate as it highlights vendor‑data‑sharing risks.",
     "category": "Security",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "number": 8,
-    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-    "source": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-    "summary": "Anthropic confirmed that it was targeted by unsuccessful cyberattacks that coincided with a breach of Google's Gemini AI models. The attacks were aimed at stealing code and intellectual property related to advanced AI systems.",
-    "importance": "",
-    "impact": "",
+    "title": "Meet the new tech laws of 2027",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "summary": "New tech laws targeting AI, social media, data centers, and age‑gating went into effect on Jan 1 2027, with New York's algorithmic‑feed ban for minors starting Jan 25 2027 California amended its AI Transparency Act to require platforms to label AI‑generated content and prohibited undisclosed AI media New York's RAISE Act now requires frontier AI model developers to publish safety frameworks and report major incidents, with reduced penalties for firms under $500 M revenue Colorado revised its 2024 AI law, narrowing scope to automated decision‑making that materially influences consequential decisions and adds consumer‑right‑to‑explanation provisions Virginia will charge large‑load data centers at least 85% of transmission and distribution costs, shifting more electricity costs to hyperscale facilities Several states (NY, CO, OR) imposed new restrictions on AI chatbots interacting with minors, including bans on emotional or romantic claims and requirements for age estimation",
+    "importance": "High",
+    "impact": "These laws will likely increase compliance costs for social‑media platforms, AI developers, and data‑center operators, and may slow deployment of personalized feeds and advanced AI models. The restrictions on AI chatbots and age‑gating could limit user engagement and require new verification systems, while the data‑center cost reforms may raise operating expenses for hyperscale providers.",
     "category": "Security",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   }
 ]
